@@ -1,0 +1,5 @@
+🔗 Paired-End Read Synchronization 
+
+Paired-end reads (R1 and R2) were initially found to be incorrectly ordered. 
+
+BBTools (repair.sh) was used to synchronize the reads and restore the correct pairing between  forward and reverse sequences. 
